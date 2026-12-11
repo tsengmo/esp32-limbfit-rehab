@@ -6,3 +6,4 @@
 設定在 `config.h`（WiFi/MQTT、腳位、門檻）。
 
 Wi-Fi 名稱與密碼已改為 `YOUR_WIFI_SSID` / `YOUR_WIFI_PASSWORD` 預留位置，燒錄前請自行填入。
+
